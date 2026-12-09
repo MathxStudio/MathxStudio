@@ -26,7 +26,7 @@
 | [**`dotfiles`**](https://github.com/MathxStudio/dotfiles) | Linux environment and daily workflow configurations (`Shell`). |
 
 > **Math Modeling Archive · [`stOOrz-Science-Mind`](https://github.com/stOOrz-Science-Mind)**  
-> Team projects from 2019–2022 ([Wall of Fame](https://github.com/stOOrz-Science-Mind/Wall-of-Fame)): [IMMC 2022 International(Outstanding, 1st place in oral defense)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_International) · [IMMC 2022 Autumn (Finalist)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_Autumn) · [IMMC 2022 Winter (Meritorious)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_Winter) · [MCM/ICM 2022](https://github.com/stOOrz-Science-Mind/MCM-ICM_2022) · [HiMCM 2021](https://github.com/stOOrz-Science-Mind/HiMCM_2021)
+> Team projects from 2019–2022 ([Wall of Fame](https://github.com/stOOrz-Science-Mind/Wall-of-Fame)): [IMMC 2022 International (Outstanding, 1st place in oral defense)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_International) · [IMMC 2022 Autumn (Finalist)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_Autumn) · [IMMC 2022 Winter (Meritorious)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_Winter) · [MCM/ICM 2022](https://github.com/stOOrz-Science-Mind/MCM-ICM_2022) · [HiMCM 2021](https://github.com/stOOrz-Science-Mind/HiMCM_2021)
 
 ---
 
