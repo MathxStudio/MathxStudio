@@ -1,33 +1,39 @@
-## Hi there 👋
+<div align="center">
 
-### 1. Some basic info.
+# Hi, I'm Allan Pan 👋
 
-My name is Allan Pan, and I'm currently a high school student. My hobby is science, with **Maths** and **Programming** in particular. I like exchanging ideas and making friends with interesting people, so feel free to send me a message by email to `mathxstudio@gmail.com`!
+[![Org](https://img.shields.io/badge/Math_Modeling-stOOrz--Science--Mind-1f6feb?style=flat-square&logo=github&logoColor=white)](https://github.com/stOOrz-Science-Mind)
+[![Email](https://img.shields.io/badge/Email-mathxstudio%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white)](mailto:mathxstudio@gmail.com)
 
-- 🔭 I’m currently working on my LaTeX style project and the website of my own.
-- 🌱 I’m currently learning C++/C, Python, and other languages, especially those linked to **Data Analysis**, and also Maths
-- 👯 I’m looking to collaborate on my personal website.
-- 🤔 I’m looking for help with html/CSS/JavaScript.
-- 💬 Ask me about Maths or basic programming stuff. I'll be online on an **irregular** basis.
-- 📫 How to reach me: My email is `mathxstudio@gmail.com`.
-- 😄 Pronouns: ~Allan~
-- ⚡ Fun fact: THE MASTER OF SIMULATION (doge
+</div>
 
-### 2. My Github status
+---
 
-<img src="https://github-readme-stats.vercel.app/api?username=mathxstudio&show_icons=true&theme=radical" alt="stats" width="500"/>
+### About Me
 
-<img src="https://streak-stats.demolab.com/?user=MathxStudio&theme=dark">
+- Undergraduate in Pure & Applied Mathematics.
+- Main mathematical interests: Probability & Statistics, Topology, and Mathematical Modeling—alongside reading into Information Theory and Game Theory.
+- Outside academics: Classical guitar, architecture, photography, and tennis.
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mathxstudio&layout=compact&theme=radical" alt="langs" width="500"/>
+---
 
-[![wakatime](https://wakatime.com/badge/user/d506f30d-1cb8-4dfe-9bef-0a1db035474e.svg)](https://wakatime.com/@d506f30d-1cb8-4dfe-9bef-0a1db035474e)
+### Projects
 
-### 3. My Projects
+| Repository | Description |
+| :--- | :--- |
+| [**`cp_generator`**](https://github.com/MathxStudio/cp_generator) | Origami crease-pattern generator & 3D fold animator enforcing flat-fold conditions (Kawasaki & Maekawa) (`Python`). |
+| [**`LaTeX_template`**](https://github.com/MathxStudio/LaTeX_template) | Personal `allan.sty` LaTeX package for mathematical writing, originally built during MCM 2022 (`TeX`). |
+| [**`dotfiles`**](https://github.com/MathxStudio/dotfiles) | Linux environment and daily workflow configurations (`Shell`). |
 
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=mathxstudio&repo=LaTeX-Templates&theme=radical" alt="readme" width="500"/>
+> **Math Modeling Archive · [`stOOrz-Science-Mind`](https://github.com/stOOrz-Science-Mind)**  
+> Team projects from 2019–2022 ([Wall of Fame](https://github.com/stOOrz-Science-Mind/Wall-of-Fame)): [IMMC 2022 International](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_International) · [IMMC 2022 Autumn (Finalist)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_Autumn) · [IMMC 2022 Winter (Meritorious)](https://github.com/stOOrz-Science-Mind/IMMC_2022_GC_Winter) · [MCM/ICM 2022](https://github.com/stOOrz-Science-Mind/MCM-ICM_2022) · [HiMCM 2021](https://github.com/stOOrz-Science-Mind/HiMCM_2021)
 
-### 4. We are serious programmers.
-<img src="https://user-images.githubusercontent.com/68184967/159121666-60aac23f-83c1-45c5-b9af-6adeb89b7d4e.jpg" alt="amusing" height="200"/>
-<img src="https://user-images.githubusercontent.com/68184967/161976106-9f60f40e-56f3-495f-8f8b-f9e42e0e4131.gif" alt="amusing" height="200"/>
-<img src="https://user-images.githubusercontent.com/68184967/159121877-7fbfcf93-59ba-4a58-8492-7b4203202a82.gif" alt="amusing" height="200"/>
+---
+
+### We are serious programmers.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/68184967/159121666-60aac23f-83c1-45c5-b9af-6adeb89b7d4e.jpg" alt="serious programmer 1" height="190" />
+  <img src="https://user-images.githubusercontent.com/68184967/161976106-9f60f40e-56f3-495f-8f8b-f9e42e0e4131.gif" alt="serious programmer 2" height="190" />
+  <img src="https://user-images.githubusercontent.com/68184967/159121877-7fbfcf93-59ba-4a58-8492-7b4203202a82.gif" alt="serious programmer 3" height="190" />
+</p>
